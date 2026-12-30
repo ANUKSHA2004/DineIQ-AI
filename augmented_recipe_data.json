@@ -1,0 +1,90 @@
+[
+    {
+        "id": 1,
+        "name": "Mushroom Udon",
+        "ingredients": [
+            "udon noodles",
+            "mushrooms",
+            "vegetable broth"
+        ],
+        "instructions": "Simmer the mushrooms in broth and add cooked noodles.",
+        "synthetic": true
+    },
+    {
+        "id": 2,
+        "name": "Lemon Pasta",
+        "ingredients": [
+            "pasta",
+            "lemon",
+            "olive oil"
+        ],
+        "instructions": "Toss cooked pasta with lemon zest and olive oil.",
+        "synthetic": true
+    },
+    {
+        "id": 3,
+        "name": "Bean Tacos",
+        "ingredients": [
+            "cooked beans",
+            "tortillas",
+            "tomatoes"
+        ],
+        "instructions": "Warm the tortillas and fill with beans and tomatoes.",
+        "synthetic": true
+    },
+    {
+        "id": 4,
+        "name": "Grilled Fish",
+        "ingredients": [
+            "cooked grilled fish",
+            "lemon",
+            "herbs"
+        ],
+        "instructions": "Serve the grilled fish with lemon and fresh herbs.",
+        "synthetic": true
+    },
+    {
+        "id": 5,
+        "name": "Vegetable Ratatouille",
+        "ingredients": [
+            "tomatoes",
+            "zucchini",
+            "eggplant"
+        ],
+        "instructions": "Simmer the chopped vegetables until tender.",
+        "synthetic": true
+    },
+    {
+        "id": 6,
+        "name": "Chicken Rice Bowl",
+        "ingredients": [
+            "cooked chicken",
+            "cooked rice",
+            "cucumber"
+        ],
+        "instructions": "Combine warm rice and cooked chicken with cucumber.",
+        "synthetic": true
+    },
+    {
+        "id": 7,
+        "name": "Herbed Rice",
+        "ingredients": [
+            "cooked rice",
+            "parsley",
+            "saffron"
+        ],
+        "instructions": "Combine warm rice with parsley and infused saffron.",
+        "synthetic": true
+    },
+    {
+        "id": 8,
+        "name": "Chickpea Salad",
+        "ingredients": [
+            "cooked chickpeas",
+            "cucumber",
+            "tomatoes"
+        ],
+        "instructions": "Mix the ingredients and serve fresh.",
+        "synthetic": true
+    }
+]

@@ -1,0 +1,1346 @@
+[
+    {
+        "itemId": 9000001,
+        "name": "Sakura Garden",
+        "location": "Torrance",
+        "type": "Restaurant",
+        "food_style": "Japanese",
+        "rating": 4.6,
+        "price_range": 1,
+        "signatures": [
+            "Mushroom Udon"
+        ],
+        "vibe": "Peaceful garden setting with elegant interiors",
+        "environment": "Peaceful garden setting with elegant interiors",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Mushroom Udon"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000002,
+        "name": "Sakura Kitchen",
+        "location": "Pasadena",
+        "type": "Restaurant",
+        "food_style": "Japanese",
+        "rating": 4.7,
+        "price_range": 2,
+        "signatures": [
+            "Mushroom Udon"
+        ],
+        "vibe": "Cozy and quiet atmosphere with soft lighting",
+        "environment": "Cozy and quiet atmosphere with soft lighting",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Mushroom Udon"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000003,
+        "name": "Sakura Terrace",
+        "location": "Silver Lake",
+        "type": "Restaurant",
+        "food_style": "Japanese",
+        "rating": 4.3,
+        "price_range": 3,
+        "signatures": [
+            "Mushroom Udon"
+        ],
+        "vibe": "Modern minimalist dining environment",
+        "environment": "Modern minimalist dining environment",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Mushroom Udon"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000004,
+        "name": "Sakura House",
+        "location": "Koreatown",
+        "type": "Restaurant",
+        "food_style": "Japanese",
+        "rating": 4.6,
+        "price_range": 4,
+        "signatures": [
+            "Mushroom Udon"
+        ],
+        "vibe": "Family-friendly casual dining space",
+        "environment": "Family-friendly casual dining space",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Mushroom Udon"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000005,
+        "name": "Sakura Table",
+        "location": "Malibu",
+        "type": "Restaurant",
+        "food_style": "Japanese",
+        "rating": 4.6,
+        "price_range": 1,
+        "signatures": [
+            "Mushroom Udon"
+        ],
+        "vibe": "Scenic outdoor seating with natural lighting",
+        "environment": "Scenic outdoor seating with natural lighting",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Mushroom Udon"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000006,
+        "name": "Sakura Courtyard",
+        "location": "Glendale",
+        "type": "Restaurant",
+        "food_style": "Japanese",
+        "rating": 4.1,
+        "price_range": 2,
+        "signatures": [
+            "Mushroom Udon"
+        ],
+        "vibe": "Traditional interiors with warm hospitality",
+        "environment": "Traditional interiors with warm hospitality",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Mushroom Udon"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000007,
+        "name": "Sakura Corner",
+        "location": "Long Beach",
+        "type": "Restaurant",
+        "food_style": "Japanese",
+        "rating": 4.3,
+        "price_range": 3,
+        "signatures": [
+            "Mushroom Udon"
+        ],
+        "vibe": "Relaxed dining space with contemporary design",
+        "environment": "Relaxed dining space with contemporary design",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Mushroom Udon"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000008,
+        "name": "Sakura Haven",
+        "location": "Sacramento",
+        "type": "Restaurant",
+        "food_style": "Japanese",
+        "rating": 4.5,
+        "price_range": 4,
+        "signatures": [
+            "Mushroom Udon"
+        ],
+        "vibe": "Intimate and peaceful evening atmosphere",
+        "environment": "Intimate and peaceful evening atmosphere",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Mushroom Udon"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000009,
+        "name": "Oliva Garden",
+        "location": "Torrance",
+        "type": "Restaurant",
+        "food_style": "Italian",
+        "rating": 4.3,
+        "price_range": 2,
+        "signatures": [
+            "Lemon Pasta"
+        ],
+        "vibe": "Cozy and quiet atmosphere with soft lighting",
+        "environment": "Cozy and quiet atmosphere with soft lighting",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Lemon Pasta"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000010,
+        "name": "Oliva Kitchen",
+        "location": "Pasadena",
+        "type": "Restaurant",
+        "food_style": "Italian",
+        "rating": 4.7,
+        "price_range": 3,
+        "signatures": [
+            "Lemon Pasta"
+        ],
+        "vibe": "Modern minimalist dining environment",
+        "environment": "Modern minimalist dining environment",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Lemon Pasta"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000011,
+        "name": "Oliva Terrace",
+        "location": "Silver Lake",
+        "type": "Restaurant",
+        "food_style": "Italian",
+        "rating": 4.7,
+        "price_range": 4,
+        "signatures": [
+            "Lemon Pasta"
+        ],
+        "vibe": "Family-friendly casual dining space",
+        "environment": "Family-friendly casual dining space",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Lemon Pasta"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000012,
+        "name": "Oliva House",
+        "location": "Koreatown",
+        "type": "Restaurant",
+        "food_style": "Italian",
+        "rating": 4.7,
+        "price_range": 1,
+        "signatures": [
+            "Lemon Pasta"
+        ],
+        "vibe": "Scenic outdoor seating with natural lighting",
+        "environment": "Scenic outdoor seating with natural lighting",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Lemon Pasta"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000013,
+        "name": "Oliva Table",
+        "location": "Malibu",
+        "type": "Restaurant",
+        "food_style": "Italian",
+        "rating": 4.3,
+        "price_range": 2,
+        "signatures": [
+            "Lemon Pasta"
+        ],
+        "vibe": "Traditional interiors with warm hospitality",
+        "environment": "Traditional interiors with warm hospitality",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Lemon Pasta"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000014,
+        "name": "Oliva Courtyard",
+        "location": "Glendale",
+        "type": "Restaurant",
+        "food_style": "Italian",
+        "rating": 4.9,
+        "price_range": 3,
+        "signatures": [
+            "Lemon Pasta"
+        ],
+        "vibe": "Relaxed dining space with contemporary design",
+        "environment": "Relaxed dining space with contemporary design",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Lemon Pasta"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000015,
+        "name": "Oliva Corner",
+        "location": "Long Beach",
+        "type": "Restaurant",
+        "food_style": "Italian",
+        "rating": 4.2,
+        "price_range": 4,
+        "signatures": [
+            "Lemon Pasta"
+        ],
+        "vibe": "Intimate and peaceful evening atmosphere",
+        "environment": "Intimate and peaceful evening atmosphere",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Lemon Pasta"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000016,
+        "name": "Oliva Haven",
+        "location": "Sacramento",
+        "type": "Restaurant",
+        "food_style": "Italian",
+        "rating": 4.2,
+        "price_range": 1,
+        "signatures": [
+            "Lemon Pasta"
+        ],
+        "vibe": "Peaceful garden setting with elegant interiors",
+        "environment": "Peaceful garden setting with elegant interiors",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Lemon Pasta"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000017,
+        "name": "Sol Garden",
+        "location": "Torrance",
+        "type": "Restaurant",
+        "food_style": "Mexican",
+        "rating": 4.6,
+        "price_range": 3,
+        "signatures": [
+            "Bean Tacos"
+        ],
+        "vibe": "Modern minimalist dining environment",
+        "environment": "Modern minimalist dining environment",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Bean Tacos"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000018,
+        "name": "Sol Kitchen",
+        "location": "Pasadena",
+        "type": "Restaurant",
+        "food_style": "Mexican",
+        "rating": 4.7,
+        "price_range": 4,
+        "signatures": [
+            "Bean Tacos"
+        ],
+        "vibe": "Family-friendly casual dining space",
+        "environment": "Family-friendly casual dining space",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Bean Tacos"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000019,
+        "name": "Sol Terrace",
+        "location": "Silver Lake",
+        "type": "Restaurant",
+        "food_style": "Mexican",
+        "rating": 4.9,
+        "price_range": 1,
+        "signatures": [
+            "Bean Tacos"
+        ],
+        "vibe": "Scenic outdoor seating with natural lighting",
+        "environment": "Scenic outdoor seating with natural lighting",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Bean Tacos"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000020,
+        "name": "Sol House",
+        "location": "Koreatown",
+        "type": "Restaurant",
+        "food_style": "Mexican",
+        "rating": 4.2,
+        "price_range": 2,
+        "signatures": [
+            "Bean Tacos"
+        ],
+        "vibe": "Traditional interiors with warm hospitality",
+        "environment": "Traditional interiors with warm hospitality",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Bean Tacos"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000021,
+        "name": "Sol Table",
+        "location": "Malibu",
+        "type": "Restaurant",
+        "food_style": "Mexican",
+        "rating": 4.8,
+        "price_range": 3,
+        "signatures": [
+            "Bean Tacos"
+        ],
+        "vibe": "Relaxed dining space with contemporary design",
+        "environment": "Relaxed dining space with contemporary design",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Bean Tacos"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000022,
+        "name": "Sol Courtyard",
+        "location": "Glendale",
+        "type": "Restaurant",
+        "food_style": "Mexican",
+        "rating": 4.6,
+        "price_range": 4,
+        "signatures": [
+            "Bean Tacos"
+        ],
+        "vibe": "Intimate and peaceful evening atmosphere",
+        "environment": "Intimate and peaceful evening atmosphere",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Bean Tacos"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000023,
+        "name": "Sol Corner",
+        "location": "Long Beach",
+        "type": "Restaurant",
+        "food_style": "Mexican",
+        "rating": 4.1,
+        "price_range": 1,
+        "signatures": [
+            "Bean Tacos"
+        ],
+        "vibe": "Peaceful garden setting with elegant interiors",
+        "environment": "Peaceful garden setting with elegant interiors",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Bean Tacos"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000024,
+        "name": "Sol Haven",
+        "location": "Sacramento",
+        "type": "Restaurant",
+        "food_style": "Mexican",
+        "rating": 4.7,
+        "price_range": 2,
+        "signatures": [
+            "Bean Tacos"
+        ],
+        "vibe": "Cozy and quiet atmosphere with soft lighting",
+        "environment": "Cozy and quiet atmosphere with soft lighting",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Bean Tacos"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000025,
+        "name": "Coral Garden",
+        "location": "Torrance",
+        "type": "Restaurant",
+        "food_style": "Seafood",
+        "rating": 4.8,
+        "price_range": 4,
+        "signatures": [
+            "Grilled Fish"
+        ],
+        "vibe": "Family-friendly casual dining space",
+        "environment": "Family-friendly casual dining space",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Grilled Fish"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000026,
+        "name": "Coral Kitchen",
+        "location": "Pasadena",
+        "type": "Restaurant",
+        "food_style": "Seafood",
+        "rating": 4.4,
+        "price_range": 1,
+        "signatures": [
+            "Grilled Fish"
+        ],
+        "vibe": "Scenic outdoor seating with natural lighting",
+        "environment": "Scenic outdoor seating with natural lighting",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Grilled Fish"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000027,
+        "name": "Coral Terrace",
+        "location": "Silver Lake",
+        "type": "Restaurant",
+        "food_style": "Seafood",
+        "rating": 4.6,
+        "price_range": 2,
+        "signatures": [
+            "Grilled Fish"
+        ],
+        "vibe": "Traditional interiors with warm hospitality",
+        "environment": "Traditional interiors with warm hospitality",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Grilled Fish"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000028,
+        "name": "Coral House",
+        "location": "Koreatown",
+        "type": "Restaurant",
+        "food_style": "Seafood",
+        "rating": 4.2,
+        "price_range": 3,
+        "signatures": [
+            "Grilled Fish"
+        ],
+        "vibe": "Relaxed dining space with contemporary design",
+        "environment": "Relaxed dining space with contemporary design",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Grilled Fish"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000029,
+        "name": "Coral Table",
+        "location": "Malibu",
+        "type": "Restaurant",
+        "food_style": "Seafood",
+        "rating": 4.3,
+        "price_range": 4,
+        "signatures": [
+            "Grilled Fish"
+        ],
+        "vibe": "Intimate and peaceful evening atmosphere",
+        "environment": "Intimate and peaceful evening atmosphere",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Grilled Fish"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000030,
+        "name": "Coral Courtyard",
+        "location": "Glendale",
+        "type": "Restaurant",
+        "food_style": "Seafood",
+        "rating": 4.7,
+        "price_range": 1,
+        "signatures": [
+            "Grilled Fish"
+        ],
+        "vibe": "Peaceful garden setting with elegant interiors",
+        "environment": "Peaceful garden setting with elegant interiors",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Grilled Fish"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000031,
+        "name": "Coral Corner",
+        "location": "Long Beach",
+        "type": "Restaurant",
+        "food_style": "Seafood",
+        "rating": 4.6,
+        "price_range": 2,
+        "signatures": [
+            "Grilled Fish"
+        ],
+        "vibe": "Cozy and quiet atmosphere with soft lighting",
+        "environment": "Cozy and quiet atmosphere with soft lighting",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Grilled Fish"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000032,
+        "name": "Coral Haven",
+        "location": "Sacramento",
+        "type": "Restaurant",
+        "food_style": "Seafood",
+        "rating": 4.5,
+        "price_range": 3,
+        "signatures": [
+            "Grilled Fish"
+        ],
+        "vibe": "Modern minimalist dining environment",
+        "environment": "Modern minimalist dining environment",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Grilled Fish"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000033,
+        "name": "Lumiere Garden",
+        "location": "Torrance",
+        "type": "Restaurant",
+        "food_style": "French",
+        "rating": 4.2,
+        "price_range": 1,
+        "signatures": [
+            "Vegetable Ratatouille"
+        ],
+        "vibe": "Scenic outdoor seating with natural lighting",
+        "environment": "Scenic outdoor seating with natural lighting",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Vegetable Ratatouille"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000034,
+        "name": "Lumiere Kitchen",
+        "location": "Pasadena",
+        "type": "Restaurant",
+        "food_style": "French",
+        "rating": 4.3,
+        "price_range": 2,
+        "signatures": [
+            "Vegetable Ratatouille"
+        ],
+        "vibe": "Traditional interiors with warm hospitality",
+        "environment": "Traditional interiors with warm hospitality",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Vegetable Ratatouille"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000035,
+        "name": "Lumiere Terrace",
+        "location": "Silver Lake",
+        "type": "Restaurant",
+        "food_style": "French",
+        "rating": 4.6,
+        "price_range": 3,
+        "signatures": [
+            "Vegetable Ratatouille"
+        ],
+        "vibe": "Relaxed dining space with contemporary design",
+        "environment": "Relaxed dining space with contemporary design",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Vegetable Ratatouille"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000036,
+        "name": "Lumiere House",
+        "location": "Koreatown",
+        "type": "Restaurant",
+        "food_style": "French",
+        "rating": 4.3,
+        "price_range": 4,
+        "signatures": [
+            "Vegetable Ratatouille"
+        ],
+        "vibe": "Intimate and peaceful evening atmosphere",
+        "environment": "Intimate and peaceful evening atmosphere",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Vegetable Ratatouille"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000037,
+        "name": "Lumiere Table",
+        "location": "Malibu",
+        "type": "Restaurant",
+        "food_style": "French",
+        "rating": 4.7,
+        "price_range": 1,
+        "signatures": [
+            "Vegetable Ratatouille"
+        ],
+        "vibe": "Peaceful garden setting with elegant interiors",
+        "environment": "Peaceful garden setting with elegant interiors",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Vegetable Ratatouille"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000038,
+        "name": "Lumiere Courtyard",
+        "location": "Glendale",
+        "type": "Restaurant",
+        "food_style": "French",
+        "rating": 4.3,
+        "price_range": 2,
+        "signatures": [
+            "Vegetable Ratatouille"
+        ],
+        "vibe": "Cozy and quiet atmosphere with soft lighting",
+        "environment": "Cozy and quiet atmosphere with soft lighting",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Vegetable Ratatouille"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000039,
+        "name": "Lumiere Corner",
+        "location": "Long Beach",
+        "type": "Restaurant",
+        "food_style": "French",
+        "rating": 4.8,
+        "price_range": 3,
+        "signatures": [
+            "Vegetable Ratatouille"
+        ],
+        "vibe": "Modern minimalist dining environment",
+        "environment": "Modern minimalist dining environment",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Vegetable Ratatouille"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000040,
+        "name": "Lumiere Haven",
+        "location": "Sacramento",
+        "type": "Restaurant",
+        "food_style": "French",
+        "rating": 4.3,
+        "price_range": 4,
+        "signatures": [
+            "Vegetable Ratatouille"
+        ],
+        "vibe": "Family-friendly casual dining space",
+        "environment": "Family-friendly casual dining space",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Vegetable Ratatouille"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000041,
+        "name": "Maple Garden",
+        "location": "Torrance",
+        "type": "Restaurant",
+        "food_style": "American",
+        "rating": 4.4,
+        "price_range": 2,
+        "signatures": [
+            "Chicken Rice Bowl"
+        ],
+        "vibe": "Traditional interiors with warm hospitality",
+        "environment": "Traditional interiors with warm hospitality",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Chicken Rice Bowl"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000042,
+        "name": "Maple Kitchen",
+        "location": "Pasadena",
+        "type": "Restaurant",
+        "food_style": "American",
+        "rating": 4.2,
+        "price_range": 3,
+        "signatures": [
+            "Chicken Rice Bowl"
+        ],
+        "vibe": "Relaxed dining space with contemporary design",
+        "environment": "Relaxed dining space with contemporary design",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Chicken Rice Bowl"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000043,
+        "name": "Maple Terrace",
+        "location": "Silver Lake",
+        "type": "Restaurant",
+        "food_style": "American",
+        "rating": 4.3,
+        "price_range": 4,
+        "signatures": [
+            "Chicken Rice Bowl"
+        ],
+        "vibe": "Intimate and peaceful evening atmosphere",
+        "environment": "Intimate and peaceful evening atmosphere",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Chicken Rice Bowl"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000044,
+        "name": "Maple House",
+        "location": "Koreatown",
+        "type": "Restaurant",
+        "food_style": "American",
+        "rating": 4.7,
+        "price_range": 1,
+        "signatures": [
+            "Chicken Rice Bowl"
+        ],
+        "vibe": "Peaceful garden setting with elegant interiors",
+        "environment": "Peaceful garden setting with elegant interiors",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Chicken Rice Bowl"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000045,
+        "name": "Maple Table",
+        "location": "Malibu",
+        "type": "Restaurant",
+        "food_style": "American",
+        "rating": 4.8,
+        "price_range": 2,
+        "signatures": [
+            "Chicken Rice Bowl"
+        ],
+        "vibe": "Cozy and quiet atmosphere with soft lighting",
+        "environment": "Cozy and quiet atmosphere with soft lighting",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Chicken Rice Bowl"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000046,
+        "name": "Maple Courtyard",
+        "location": "Glendale",
+        "type": "Restaurant",
+        "food_style": "American",
+        "rating": 4.4,
+        "price_range": 3,
+        "signatures": [
+            "Chicken Rice Bowl"
+        ],
+        "vibe": "Modern minimalist dining environment",
+        "environment": "Modern minimalist dining environment",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Chicken Rice Bowl"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000047,
+        "name": "Maple Corner",
+        "location": "Long Beach",
+        "type": "Restaurant",
+        "food_style": "American",
+        "rating": 4.5,
+        "price_range": 4,
+        "signatures": [
+            "Chicken Rice Bowl"
+        ],
+        "vibe": "Family-friendly casual dining space",
+        "environment": "Family-friendly casual dining space",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Chicken Rice Bowl"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000048,
+        "name": "Maple Haven",
+        "location": "Sacramento",
+        "type": "Restaurant",
+        "food_style": "American",
+        "rating": 4.7,
+        "price_range": 1,
+        "signatures": [
+            "Chicken Rice Bowl"
+        ],
+        "vibe": "Scenic outdoor seating with natural lighting",
+        "environment": "Scenic outdoor seating with natural lighting",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Chicken Rice Bowl"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000049,
+        "name": "Saffron Garden",
+        "location": "Torrance",
+        "type": "Restaurant",
+        "food_style": "Persian",
+        "rating": 4.2,
+        "price_range": 3,
+        "signatures": [
+            "Herbed Rice"
+        ],
+        "vibe": "Relaxed dining space with contemporary design",
+        "environment": "Relaxed dining space with contemporary design",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Herbed Rice"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000050,
+        "name": "Saffron Kitchen",
+        "location": "Pasadena",
+        "type": "Restaurant",
+        "food_style": "Persian",
+        "rating": 4.7,
+        "price_range": 4,
+        "signatures": [
+            "Herbed Rice"
+        ],
+        "vibe": "Intimate and peaceful evening atmosphere",
+        "environment": "Intimate and peaceful evening atmosphere",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Herbed Rice"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000051,
+        "name": "Saffron Terrace",
+        "location": "Silver Lake",
+        "type": "Restaurant",
+        "food_style": "Persian",
+        "rating": 4.6,
+        "price_range": 1,
+        "signatures": [
+            "Herbed Rice"
+        ],
+        "vibe": "Peaceful garden setting with elegant interiors",
+        "environment": "Peaceful garden setting with elegant interiors",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Herbed Rice"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000052,
+        "name": "Saffron House",
+        "location": "Koreatown",
+        "type": "Restaurant",
+        "food_style": "Persian",
+        "rating": 4.4,
+        "price_range": 2,
+        "signatures": [
+            "Herbed Rice"
+        ],
+        "vibe": "Cozy and quiet atmosphere with soft lighting",
+        "environment": "Cozy and quiet atmosphere with soft lighting",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Herbed Rice"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000053,
+        "name": "Saffron Table",
+        "location": "Malibu",
+        "type": "Restaurant",
+        "food_style": "Persian",
+        "rating": 4.5,
+        "price_range": 3,
+        "signatures": [
+            "Herbed Rice"
+        ],
+        "vibe": "Modern minimalist dining environment",
+        "environment": "Modern minimalist dining environment",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Herbed Rice"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000054,
+        "name": "Saffron Courtyard",
+        "location": "Glendale",
+        "type": "Restaurant",
+        "food_style": "Persian",
+        "rating": 4.6,
+        "price_range": 4,
+        "signatures": [
+            "Herbed Rice"
+        ],
+        "vibe": "Family-friendly casual dining space",
+        "environment": "Family-friendly casual dining space",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Herbed Rice"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000055,
+        "name": "Saffron Corner",
+        "location": "Long Beach",
+        "type": "Restaurant",
+        "food_style": "Persian",
+        "rating": 4.6,
+        "price_range": 1,
+        "signatures": [
+            "Herbed Rice"
+        ],
+        "vibe": "Scenic outdoor seating with natural lighting",
+        "environment": "Scenic outdoor seating with natural lighting",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Herbed Rice"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000056,
+        "name": "Saffron Haven",
+        "location": "Sacramento",
+        "type": "Restaurant",
+        "food_style": "Persian",
+        "rating": 4.7,
+        "price_range": 2,
+        "signatures": [
+            "Herbed Rice"
+        ],
+        "vibe": "Traditional interiors with warm hospitality",
+        "environment": "Traditional interiors with warm hospitality",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Herbed Rice"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000057,
+        "name": "Willow Garden",
+        "location": "Torrance",
+        "type": "Restaurant",
+        "food_style": "Plant-Based",
+        "rating": 4.2,
+        "price_range": 4,
+        "signatures": [
+            "Chickpea Salad"
+        ],
+        "vibe": "Intimate and peaceful evening atmosphere",
+        "environment": "Intimate and peaceful evening atmosphere",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Chickpea Salad"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000058,
+        "name": "Willow Kitchen",
+        "location": "Pasadena",
+        "type": "Restaurant",
+        "food_style": "Plant-Based",
+        "rating": 4.2,
+        "price_range": 1,
+        "signatures": [
+            "Chickpea Salad"
+        ],
+        "vibe": "Peaceful garden setting with elegant interiors",
+        "environment": "Peaceful garden setting with elegant interiors",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Chickpea Salad"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000059,
+        "name": "Willow Terrace",
+        "location": "Silver Lake",
+        "type": "Restaurant",
+        "food_style": "Plant-Based",
+        "rating": 4.9,
+        "price_range": 2,
+        "signatures": [
+            "Chickpea Salad"
+        ],
+        "vibe": "Cozy and quiet atmosphere with soft lighting",
+        "environment": "Cozy and quiet atmosphere with soft lighting",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Chickpea Salad"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000060,
+        "name": "Willow House",
+        "location": "Koreatown",
+        "type": "Restaurant",
+        "food_style": "Plant-Based",
+        "rating": 4.9,
+        "price_range": 3,
+        "signatures": [
+            "Chickpea Salad"
+        ],
+        "vibe": "Modern minimalist dining environment",
+        "environment": "Modern minimalist dining environment",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Chickpea Salad"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000061,
+        "name": "Willow Table",
+        "location": "Malibu",
+        "type": "Restaurant",
+        "food_style": "Plant-Based",
+        "rating": 4.5,
+        "price_range": 4,
+        "signatures": [
+            "Chickpea Salad"
+        ],
+        "vibe": "Family-friendly casual dining space",
+        "environment": "Family-friendly casual dining space",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Chickpea Salad"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000062,
+        "name": "Willow Courtyard",
+        "location": "Glendale",
+        "type": "Restaurant",
+        "food_style": "Plant-Based",
+        "rating": 4.8,
+        "price_range": 1,
+        "signatures": [
+            "Chickpea Salad"
+        ],
+        "vibe": "Scenic outdoor seating with natural lighting",
+        "environment": "Scenic outdoor seating with natural lighting",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Chickpea Salad"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000063,
+        "name": "Willow Corner",
+        "location": "Long Beach",
+        "type": "Restaurant",
+        "food_style": "Plant-Based",
+        "rating": 4.8,
+        "price_range": 2,
+        "signatures": [
+            "Chickpea Salad"
+        ],
+        "vibe": "Traditional interiors with warm hospitality",
+        "environment": "Traditional interiors with warm hospitality",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Chickpea Salad"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000064,
+        "name": "Willow Haven",
+        "location": "Sacramento",
+        "type": "Restaurant",
+        "food_style": "Plant-Based",
+        "rating": 4.2,
+        "price_range": 3,
+        "signatures": [
+            "Chickpea Salad"
+        ],
+        "vibe": "Relaxed dining space with contemporary design",
+        "environment": "Relaxed dining space with contemporary design",
+        "highlights": [
+            "Fresh ingredients",
+            "Friendly service",
+            "Chickpea Salad"
+        ],
+        "shortcomings": "Limited seating during peak hours",
+        "synthetic": true
+    }
+]

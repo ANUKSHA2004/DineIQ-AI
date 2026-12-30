@@ -1,0 +1,386 @@
+[
+    {
+        "itemId": 9000001,
+        "rating": 4,
+        "review": "The Mushroom Udon was enjoyable. The restaurant offers a peaceful garden setting with elegant interiors.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000002,
+        "rating": 4,
+        "review": "The Mushroom Udon was enjoyable. The restaurant offers a cozy and quiet atmosphere with soft lighting.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000003,
+        "rating": 4,
+        "review": "The Mushroom Udon was enjoyable. The restaurant offers a modern minimalist dining environment.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000004,
+        "rating": 4,
+        "review": "The Mushroom Udon was enjoyable. The restaurant offers a family-friendly casual dining space.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000005,
+        "rating": 4,
+        "review": "The Mushroom Udon was enjoyable. The restaurant offers a scenic outdoor seating with natural lighting.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000006,
+        "rating": 4,
+        "review": "The Mushroom Udon was enjoyable. The restaurant offers a traditional interiors with warm hospitality.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000007,
+        "rating": 4,
+        "review": "The Mushroom Udon was enjoyable. The restaurant offers a relaxed dining space with contemporary design.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000008,
+        "rating": 5,
+        "review": "The Mushroom Udon was enjoyable. The restaurant offers a intimate and peaceful evening atmosphere.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000009,
+        "rating": 5,
+        "review": "The Lemon Pasta was enjoyable. The restaurant offers a cozy and quiet atmosphere with soft lighting.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000010,
+        "rating": 4,
+        "review": "The Lemon Pasta was enjoyable. The restaurant offers a modern minimalist dining environment.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000011,
+        "rating": 4,
+        "review": "The Lemon Pasta was enjoyable. The restaurant offers a family-friendly casual dining space.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000012,
+        "rating": 5,
+        "review": "The Lemon Pasta was enjoyable. The restaurant offers a scenic outdoor seating with natural lighting.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000013,
+        "rating": 4,
+        "review": "The Lemon Pasta was enjoyable. The restaurant offers a traditional interiors with warm hospitality.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000014,
+        "rating": 5,
+        "review": "The Lemon Pasta was enjoyable. The restaurant offers a relaxed dining space with contemporary design.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000015,
+        "rating": 5,
+        "review": "The Lemon Pasta was enjoyable. The restaurant offers a intimate and peaceful evening atmosphere.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000016,
+        "rating": 5,
+        "review": "The Lemon Pasta was enjoyable. The restaurant offers a peaceful garden setting with elegant interiors.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000017,
+        "rating": 4,
+        "review": "The Bean Tacos was enjoyable. The restaurant offers a modern minimalist dining environment.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000018,
+        "rating": 4,
+        "review": "The Bean Tacos was enjoyable. The restaurant offers a family-friendly casual dining space.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000019,
+        "rating": 5,
+        "review": "The Bean Tacos was enjoyable. The restaurant offers a scenic outdoor seating with natural lighting.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000020,
+        "rating": 5,
+        "review": "The Bean Tacos was enjoyable. The restaurant offers a traditional interiors with warm hospitality.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000021,
+        "rating": 5,
+        "review": "The Bean Tacos was enjoyable. The restaurant offers a relaxed dining space with contemporary design.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000022,
+        "rating": 4,
+        "review": "The Bean Tacos was enjoyable. The restaurant offers a intimate and peaceful evening atmosphere.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000023,
+        "rating": 4,
+        "review": "The Bean Tacos was enjoyable. The restaurant offers a peaceful garden setting with elegant interiors.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000024,
+        "rating": 4,
+        "review": "The Bean Tacos was enjoyable. The restaurant offers a cozy and quiet atmosphere with soft lighting.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000025,
+        "rating": 4,
+        "review": "The Grilled Fish was enjoyable. The restaurant offers a family-friendly casual dining space.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000026,
+        "rating": 5,
+        "review": "The Grilled Fish was enjoyable. The restaurant offers a scenic outdoor seating with natural lighting.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000027,
+        "rating": 5,
+        "review": "The Grilled Fish was enjoyable. The restaurant offers a traditional interiors with warm hospitality.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000028,
+        "rating": 5,
+        "review": "The Grilled Fish was enjoyable. The restaurant offers a relaxed dining space with contemporary design.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000029,
+        "rating": 5,
+        "review": "The Grilled Fish was enjoyable. The restaurant offers a intimate and peaceful evening atmosphere.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000030,
+        "rating": 4,
+        "review": "The Grilled Fish was enjoyable. The restaurant offers a peaceful garden setting with elegant interiors.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000031,
+        "rating": 4,
+        "review": "The Grilled Fish was enjoyable. The restaurant offers a cozy and quiet atmosphere with soft lighting.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000032,
+        "rating": 4,
+        "review": "The Grilled Fish was enjoyable. The restaurant offers a modern minimalist dining environment.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000033,
+        "rating": 5,
+        "review": "The Vegetable Ratatouille was enjoyable. The restaurant offers a scenic outdoor seating with natural lighting.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000034,
+        "rating": 4,
+        "review": "The Vegetable Ratatouille was enjoyable. The restaurant offers a traditional interiors with warm hospitality.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000035,
+        "rating": 4,
+        "review": "The Vegetable Ratatouille was enjoyable. The restaurant offers a relaxed dining space with contemporary design.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000036,
+        "rating": 4,
+        "review": "The Vegetable Ratatouille was enjoyable. The restaurant offers a intimate and peaceful evening atmosphere.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000037,
+        "rating": 5,
+        "review": "The Vegetable Ratatouille was enjoyable. The restaurant offers a peaceful garden setting with elegant interiors.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000038,
+        "rating": 4,
+        "review": "The Vegetable Ratatouille was enjoyable. The restaurant offers a cozy and quiet atmosphere with soft lighting.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000039,
+        "rating": 5,
+        "review": "The Vegetable Ratatouille was enjoyable. The restaurant offers a modern minimalist dining environment.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000040,
+        "rating": 5,
+        "review": "The Vegetable Ratatouille was enjoyable. The restaurant offers a family-friendly casual dining space.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000041,
+        "rating": 5,
+        "review": "The Chicken Rice Bowl was enjoyable. The restaurant offers a traditional interiors with warm hospitality.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000042,
+        "rating": 4,
+        "review": "The Chicken Rice Bowl was enjoyable. The restaurant offers a relaxed dining space with contemporary design.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000043,
+        "rating": 5,
+        "review": "The Chicken Rice Bowl was enjoyable. The restaurant offers a intimate and peaceful evening atmosphere.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000044,
+        "rating": 5,
+        "review": "The Chicken Rice Bowl was enjoyable. The restaurant offers a peaceful garden setting with elegant interiors.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000045,
+        "rating": 5,
+        "review": "The Chicken Rice Bowl was enjoyable. The restaurant offers a cozy and quiet atmosphere with soft lighting.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000046,
+        "rating": 4,
+        "review": "The Chicken Rice Bowl was enjoyable. The restaurant offers a modern minimalist dining environment.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000047,
+        "rating": 4,
+        "review": "The Chicken Rice Bowl was enjoyable. The restaurant offers a family-friendly casual dining space.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000048,
+        "rating": 4,
+        "review": "The Chicken Rice Bowl was enjoyable. The restaurant offers a scenic outdoor seating with natural lighting.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000049,
+        "rating": 4,
+        "review": "The Herbed Rice was enjoyable. The restaurant offers a relaxed dining space with contemporary design.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000050,
+        "rating": 5,
+        "review": "The Herbed Rice was enjoyable. The restaurant offers a intimate and peaceful evening atmosphere.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000051,
+        "rating": 5,
+        "review": "The Herbed Rice was enjoyable. The restaurant offers a peaceful garden setting with elegant interiors.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000052,
+        "rating": 5,
+        "review": "The Herbed Rice was enjoyable. The restaurant offers a cozy and quiet atmosphere with soft lighting.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000053,
+        "rating": 4,
+        "review": "The Herbed Rice was enjoyable. The restaurant offers a modern minimalist dining environment.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000054,
+        "rating": 4,
+        "review": "The Herbed Rice was enjoyable. The restaurant offers a family-friendly casual dining space.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000055,
+        "rating": 5,
+        "review": "The Herbed Rice was enjoyable. The restaurant offers a scenic outdoor seating with natural lighting.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000056,
+        "rating": 5,
+        "review": "The Herbed Rice was enjoyable. The restaurant offers a traditional interiors with warm hospitality.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000057,
+        "rating": 5,
+        "review": "The Chickpea Salad was enjoyable. The restaurant offers a intimate and peaceful evening atmosphere.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000058,
+        "rating": 4,
+        "review": "The Chickpea Salad was enjoyable. The restaurant offers a peaceful garden setting with elegant interiors.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000059,
+        "rating": 5,
+        "review": "The Chickpea Salad was enjoyable. The restaurant offers a cozy and quiet atmosphere with soft lighting.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000060,
+        "rating": 4,
+        "review": "The Chickpea Salad was enjoyable. The restaurant offers a modern minimalist dining environment.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000061,
+        "rating": 4,
+        "review": "The Chickpea Salad was enjoyable. The restaurant offers a family-friendly casual dining space.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000062,
+        "rating": 5,
+        "review": "The Chickpea Salad was enjoyable. The restaurant offers a scenic outdoor seating with natural lighting.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000063,
+        "rating": 4,
+        "review": "The Chickpea Salad was enjoyable. The restaurant offers a traditional interiors with warm hospitality.",
+        "synthetic": true
+    },
+    {
+        "itemId": 9000064,
+        "rating": 4,
+        "review": "The Chickpea Salad was enjoyable. The restaurant offers a relaxed dining space with contemporary design.",
+        "synthetic": true
+    }
+]

@@ -1,0 +1,50 @@
+{
+    "Project": "DineIQ",
+    "Evaluation Date": "2026-12-29T21:43:42.006159",
+    "Total Restaurants": 64,
+    "Queries Evaluated": 15,
+    "Top K": 5,
+    "Label Type": "Automatic metadata-based relevance labels",
+    "Algorithms": [
+        {
+            "Algorithm": "BM25",
+            "Precision@5": 1.0,
+            "Recall@5": 0.625,
+            "NDCG@5": 1.0,
+            "MRR@5": 1.0,
+            "Latency (ms)": 0.17075751287241778
+        },
+        {
+            "Algorithm": "Hybrid + CrossEncoder",
+            "Precision@5": 1.0,
+            "Recall@5": 0.625,
+            "NDCG@5": 1.0,
+            "MRR@5": 1.0,
+            "Latency (ms)": 246.16787019185722
+        },
+        {
+            "Algorithm": "Hybrid RRF",
+            "Precision@5": 1.0,
+            "Recall@5": 0.625,
+            "NDCG@5": 1.0,
+            "MRR@5": 1.0,
+            "Latency (ms)": 33.02952186204493
+        },
+        {
+            "Algorithm": "TF-IDF",
+            "Precision@5": 1.0,
+            "Recall@5": 0.625,
+            "NDCG@5": 1.0,
+            "MRR@5": 1.0,
+            "Latency (ms)": 3.8703956020375094
+        },
+        {
+            "Algorithm": "Semantic FAISS",
+            "Precision@5": 0.9600000000000001,
+            "Recall@5": 0.6,
+            "NDCG@5": 0.9672493538606949,
+            "MRR@5": 1.0,
+            "Latency (ms)": 31.379041199882824
+        }
+    ]
+}

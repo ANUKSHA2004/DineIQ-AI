@@ -1,0 +1,15 @@
+gradio==5.50.0
+pandas==2.2.3
+numpy==2.4.6
+plotly==7.3.0
+scikit-learn==1.9.1
+sentence-transformers==6.3.0
+faiss-cpu==1.16.1
+rank-bm25==0.2.2
+ibm-watsonx-ai==1.4.7
+Pillow==11.3.0
+torch==2.16.0
+transformers==5.27.1
+requests==2.34.2
+
+python-dotenv>=1.0,<2
